@@ -1,0 +1,22 @@
+name: fastlive_player
+description: >-
+  Low-latency live video player for Android (AndroidX Media3 ExoPlayer):
+  fast start, decoder fallback, SurfaceView output, small buffers.
+  Built for go2rtc fMP4 / HLS camera streams.
+version: 1.0.0
+homepage: https://github.com/YOUR_GITHUB/fastlive_player
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: dev.fastlive.fastlive_player
+        pluginClass: FastLivePlayerPlugin
